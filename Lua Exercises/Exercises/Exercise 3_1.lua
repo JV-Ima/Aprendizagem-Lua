@@ -1,0 +1,6 @@
+val_1 = math.random (0,255)
+val_2 = math.random (0,255)
+val_3 = math.random (0,255)
+print ("R: ".. val_1)
+print ("G: ".. val_2)
+print ("B: ".. val_3)
